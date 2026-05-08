@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chocotejas CAVA</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/whatsapp.css">
+</head>    
+
+<body>
+    <h4 class="direccion">
+        Av. El sol 345, Magdalena del mar / 956344567
+    </h4>
+    <header class="cabecera-estilos">
+        <nav class="main-nav">
+            <a href="index.html">Inicio</a>
+            <a href="conocenos.html">Conocenos</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="insumos.html">Insumos</a>
+            <a href="productos.html">Nuestros productos</a>
+            <a href="locales.html">Direcciones de tiendas</a>
+            <a href="contactanos.html">Contactanos</a>
+            <a href="carrito.html">Carrito</a>
+        </nav>
+        <img src="Imagenes/Logo-de-chocotejas-CAVA-512x512-sin-fondo.webp" class="logo" alt="logo empresa">
+
+         <img src="Imagenes/banner-cava-chocos.webp" class="banner" alt="Fondo de página web">
+    </header>
+    <main class="contenedor">
+            <img src="Imagenes/caja-de-chocotejas-de-pecanas-cava-horizontal.webp"  alt="imagen de presentacion 01">
+            <img src="Imagenes/Colección-de-chocos-CAVA-de-01-unidades.webp"  alt="imagen de presentacion 02">
+    </main>
+    <footer>
+        <div class="footer-contenedor">
+    
+            <div>
+                <h2>Servicio al cliente</h2>
+                <ul class="enlaces">
+                    <li enl><a href="#">Términos y condiciones</a></li>
+                    <li enl> <a href="#">Políticas de privacidad</a></li>
+                    <li enl><a href="#">Preguntas frecuentes</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h2>¿Alguna Pregunta?</h2>
+                <ul class="enlaces">
+                    <li><a href="#">cavachocos@cava.pe</a></li>
+                    <li><a href="#">+51 9456323589</a></li>
+                    <li><a href="#">Contáctanos</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <p>Derechos de autor © 2026 Chocotejas CAVA | Desarrollado por cava & soluciones.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+  <!-- FLOTANTE: CHATBOT + WHATSAPP -->
+  <div class="flotante-cluster">
+
+    <div class="chatbot-panel" id="chatbot-panel" aria-hidden="true" role="dialog" aria-label="Chat de soporte">
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <div class="chatbot-avatar">DMC</div>
+          <div>
+            <strong>Asistente CAVA</strong>
+            <span class="chatbot-estado">En linea</span>
+          </div>
+        </div>
+        <button class="chatbot-cerrar" id="chatbot-cerrar" type="button" aria-label="Cerrar chat">✕</button>
+      </div>
+      <div class="chatbot-mensajes" id="chatbot-mensajes">
+        <div class="chatbot-msg bot">¡Hola! Soy cava tu asistente virtual. ¿En qué puedo ayudarte hoy?</div>
+      </div>
+      <div class="chatbot-entrada">
+        <input type="text" id="chatbot-input" placeholder="Escribe un mensaje..." autocomplete="off">
+        <button type="button" id="chatbot-enviar" aria-label="Enviar">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <button class="btn-chatbot" id="btn-chatbot" type="button" aria-label="Abrir chat" aria-expanded="false">
+      <svg class="chatbot-icon-chat" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+        <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+      </svg>
+      <svg class="chatbot-icon-cerrar" viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+        <path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/>
+      </svg>
+    </button>
+
+    <a class="btn-whatsapp" href="https://wa.me/51999999999" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </a>
+
+  </div>
+<script src="js/whattsap.js"></script>
+
+</body>
+</html>

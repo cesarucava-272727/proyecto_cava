@@ -1,0 +1,698 @@
+:root{
+    /* Identidad */ 
+    --color-principal:    #fbc74e;
+    --color-secundario:   #f8a500;
+    --color-letrasmenu:   #f74200;
+    --color-piedepagina1: #ce1614;
+    --color-fondo:        #FFFFFF;
+    --color-dellogo:      #cf1611;
+    --color-titulosmayor: #1d1818;
+    --color-botones:      #ae1212;
+    --color-bordes:       rgba(0,0,0,0.08);
+    --color-enlaces:      #f2eeee; 
+    --color-enlaces1:     #aaaaaa;
+    --color-tituloenlace: #e9b90b; 
+
+
+
+    /* Espacios y formas */
+    --font-main:   'Segoe UI', system-ui, sans-serif;
+    --radius-sm:   6px;
+    --radius-md:   10px;
+    --radius-lg:   16px;
+    --shadow-card: 0 2px 8px rgba(13, 27, 42, 0.08);
+}
+
+    /* ── Reset y base ── */
+    *, *::before, 
+    *::after 
+    {
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0;
+    }
+
+    .direccion{
+        color: var(--color-secundario);
+        text-decoration: none;
+        margin-left: 16px;
+        font-size: 20px;
+    }
+
+    .cabecera-estilos {
+        background-color: var(--color-principal);
+        color: var(--color-letrasmenu);
+        padding: 16px 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+        
+    .main-nav a {
+        color: var(--color-letrasmenu);
+        text-decoration: none;
+        margin-left: 16px;
+        font-size: 20px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    .logo {
+        margin: 0;
+        height: 50px;
+        width: auto;
+    }
+
+    .banner {
+        margin: 50;
+        width: 1870px;
+    }
+
+    .contenedor{
+        display: flex;
+        justify-content: center;
+        gap: 10px; /* espacio entre imágenes */
+
+    }
+
+    .contenedor img {
+        width: 40%; /* cada imagen ocupa la mitad */
+        height: auto;
+        object-fit: cover;
+    }
+
+
+    footer {
+        background-color: var(--color-piedepagina1);
+        color: #94a3b8;
+        padding: 24px 32px;
+        margin-top: 48px;
+        text-align: center;
+    }
+
+    .footer-contenedor {
+        display: flex;
+        justify-content: space-between; /* separa columnas */
+        gap: 20px;
+        flex-wrap: wrap; /* para que sea responsive */
+    }
+
+    footer h2 {
+    color: var(--color-tituloenlace);
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+    }
+
+    .enlaces {
+    color: var(--color-tituloenlace);
+    text-decoration: underline;
+    }
+
+   
+    footer a {
+        color: var(--color-enlaces);
+        text-decoration: none; /* opcional */
+    }
+
+    footer a:hover {
+        color: var(--color-enlaces1); /* efecto al pasar el mouse */
+    }
+
+
+    /*conocenos*/
+
+     /* CONTENEDOR PRINCIPAL */
+    .contenedor_ima {
+        width: 80%;
+        margin: auto;
+        padding: 30px 0;
+    }
+
+    /* SECCIÓN SUPERIOR (HISTORIA + CHOCOLATE) */
+    .top-flex {
+        display: flex;
+        gap: 40px;
+        justify-content: space-between;
+        align-items: stretch;
+        margin-bottom: 40px;
+    }
+
+    .card {
+        flex: 1;
+        background: #f5f5f5;
+        border-radius: 12px;
+        text-align: center;
+        padding: 40px 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+        color: red;
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .card img {
+        width: 220px;   /* MÁS GRANDE */
+        max-width: 100%;
+    }
+
+    /* SECCIÓN DE BARRAS */
+    .info {
+        margin-top: 20px;
+    }
+
+    .info h3 {
+        font-size: 20px;
+        margin: 20px 0 8px;
+    }
+
+    /* BARRA BASE */
+    .barra {
+        width: 100%;
+        height: 30px;  /* MÁS GRUESA */
+        background: #d9d9d9;
+        border-radius: 8px;
+        overflow: hidden;
+        margin-bottom: 20px;
+    }
+
+    /* PROGRESO */
+    .progreso {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        padding-left: 15px;
+        font-size: 15px;
+        font-weight: bold;
+        color: white;
+    }
+
+    /* COLORES Y TAMAÑOS */
+    .amarillo {
+        width: 75%;
+        background: #f4b400;
+    }
+
+    .naranja {
+        width: 90%;
+        background: #ff6d00;
+    }
+
+    .marron {
+        width: 80%;
+        background: #8b4a00;
+    }
+
+    @media (max-width: 768px) {
+        .top-flex {
+        flex-direction: column;
+        }
+
+        .card {
+         padding: 30px 15px;
+        }
+
+        .card img {
+         width: 180px;
+        }
+    }
+
+
+    /*nosotros*/
+    /* CONTENEDOR GENERAL */
+    .contenedor_nos {
+        padding: 40px 20px;
+        background: #f5f5f5;
+    }
+
+    /* BLOQUE QUIENES SOMOS */
+    .nosotros-box {
+        display: flex;
+        gap: 30px;
+        background: #fff;
+        padding: 25px;
+        border-radius: 12px;
+        align-items: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        margin-bottom: 50px;
+    }
+
+    .nosotros-img img {
+        width: 100%;
+        max-width: 400px;
+        border-radius: 10px;
+    }
+
+    .nosotros-texto h2 {
+        margin-bottom: 15px;
+    }
+
+    .nosotros-texto p {
+        margin-bottom: 10px;
+        line-height: 1.5;
+
+    }
+
+    /* MISION Y VISION */
+    .mision-vision {
+        display: flex;
+        justify-content: space-around;
+        gap: 30px;
+        text-align: center;
+    }
+
+    .card {
+        max-width: 400px;
+    }
+
+    /* ICONO ROJO */
+    .icono {
+        width: 100px;
+        height: 100px;
+        background: red;
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        margin: 0 auto 15px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+
+        .nosotros-box {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .mision-vision {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    /****************** insumos ****************************/
+
+    /* CONTENEDOR FLEX */
+    #contenedorinsumos {
+        display: flex;
+        flex-wrap: wrap; /* permite múltiples filas */
+        gap: 20px;
+        justify-content: center;
+        padding: 40px;
+    }
+
+    /* CADA ITEM */
+    .item {
+        flex: 0 0 calc(33.333% - 20px); /* 3 columnas exactas */
+        background: #fff;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    /* IMAGEN */
+    .item img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .item {
+            flex: 0 0 calc(50% - 20px); /* 2 columnas en tablet */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .item {
+            flex: 0 0 100%; /* 1 columna en celular */
+        }
+    }
+
+    /****************************productos****************************/
+    /* CONTENEDOR FLEX */
+    #contenedorproductos {
+        display: flex;
+        flex-wrap: wrap; /* permite múltiples filas */
+        gap: 20px;
+        justify-content: center;
+        padding: 40px;
+    }
+
+    .cajax12 {
+        text-align: center;
+        font-size: 28px;
+        font-weight: 700;
+        color: #5a0f2e; /* guinda elegante */
+        margin: 40px 0;
+        position: relative;
+        letter-spacing: 1px;
+    }
+
+    .cajax12::after {
+    content: "";
+    display: block;
+    width: 1800px;
+    height: 4px;
+    background: #a11242; /* rojo/guinda */
+    margin: 10px auto 0;
+    border-radius: 5px;
+}
+
+    /* CADA ITEM */
+    .item {
+        flex: 0 0 calc(33.333% - 20px); /* 3 columnas exactas */
+        background: #fff;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    /* IMAGEN */
+    .item img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .item {
+            flex: 0 0 calc(50% - 20px); /* 2 columnas en tablet */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .item {
+            flex: 0 0 100%; /* 1 columna en celular */
+        }
+    }
+
+    /********************insumos*********************/
+    /* CONTENEDOR FLEX */
+    #contenedorinsumos {
+        display: flex;
+        flex-wrap: wrap; /* permite múltiples filas */
+        gap: 20px;
+        justify-content: center;
+        padding: 40px;
+    }
+
+    /* CADA ITEM */
+    .item {
+        flex: 0 0 calc(33.333% - 20px); /* 3 columnas exactas */
+        background: #fff;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    /* IMAGEN */
+    .item img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .item {
+            flex: 0 0 calc(50% - 20px); /* 2 columnas en tablet */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .item {
+            flex: 0 0 100%; /* 1 columna en celular */
+        }
+    }
+
+    /************************locales LIMA********************/
+    /* CONTENEDOR FLEX */
+    #contenedorlocalLima {
+        display: flex;
+        flex-wrap: wrap; /* permite múltiples filas */
+        gap: 20px;
+        justify-content: center;
+        padding: 40px;
+    }
+
+    .localesL {
+        text-align: center;
+        font-size: 28px;
+        font-weight: 700;
+        color: #5a0f2e; /* guinda elegante */
+        margin: 40px 0;
+        position: relative;
+        letter-spacing: 1px;
+    }
+
+    .localesL::after {
+    content: "";
+    display: block;
+    width: 1800px;
+    height: 4px;
+    background: #a11242; /* rojo/guinda */
+    margin: 10px auto 0;
+    border-radius: 5px;
+    }
+
+    /* CADA ITEM */
+    .item {
+        flex: 0 0 calc(83.333% - 20px); /* 3 columnas exactas */
+        background: #fff;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    /* IMAGEN */
+    .item img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .item {
+            flex: 0 0 calc(50% - 20px); /* 2 columnas en tablet */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .item {
+            flex: 0 0 100%; /* 1 columna en celular */
+        }
+    }
+
+    /************************locales PROVINCIA********************/
+     #contenedorlocalprovincia {
+        display: flex;
+        flex-wrap: wrap; /* permite múltiples filas */
+        gap: 20px;
+        justify-content: center;
+        padding: 40px;
+    }
+
+    .localesP {
+        text-align: center;
+        font-size: 28px;
+        font-weight: 700;
+        color: #5a0f2e; /* guinda elegante */
+        margin: 40px 0;
+        position: relative;
+        letter-spacing: 1px;
+    }
+
+    .localesP::after {
+    content: "";
+    display: block;
+    width: 1800px;
+    height: 4px;
+    background: #a11242; /* rojo/guinda */
+    margin: 10px auto 0;
+    border-radius: 5px;
+    }
+
+/* CADA ITEM */
+    .item {
+        flex: 0 0 calc(83.333% - 20px); /* 3 columnas exactas */
+        background: #fff;
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    /* IMAGEN */
+    .item img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+        .item {
+            flex: 0 0 calc(50% - 20px); /* 2 columnas en tablet */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .item {
+            flex: 0 0 100%; /* 1 columna en celular */
+        }
+    }
+    
+    /* ================= CONTACTANOS ================= */
+
+    .contenedor_cont{
+        background-image: url("../Imagenes/imagen_contactanos.png");
+        background-size: cover;
+        background-position: center;
+        padding: 60px 5%;
+    }
+
+    /* FLEX PRINCIPAL */
+    .contacto-flex{
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:30px;
+        flex-wrap:wrap;
+    }
+
+    /* IZQUIERDA */
+    .contacto-info{
+        flex:1;
+        color:rgb(125, 6, 6);
+    }
+
+    .contacto-info h1{
+        font-size:60px;
+        margin-bottom:10px;
+    }
+
+    .subtitulo{
+        margin-bottom:30px;
+        font-size:18px;
+    }
+
+    .info-grid{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:25px;
+    }
+
+    .item{
+        display:flex;
+        align-items:flex-start;
+        gap:15px;
+        font-size:25px;
+    }
+
+    .icono{
+        background:#ff6b6b;
+        width:45px;
+        height:45px;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        border-radius:12px;
+        font-size:18px;
+        color:white;
+    }
+    /* FORMULARIO */
+    .contacto-form{
+        flex:1;
+        background:#8b0000;
+        padding:35px;
+        border-radius:15px;
+        color:white;
+        max-width:450px;
+    }
+
+    .contacto-form h2{
+        margin-bottom:10px;
+    }
+
+    .contacto-form p{
+        margin-bottom:20px;
+        font-size:14px;
+    }
+
+    .contacto-form form{
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .contacto-form input,
+    .contacto-form textarea{
+        padding:14px;
+        border:none;
+        border-radius:10px;
+        outline:none;
+    }
+
+    .contacto-form textarea{
+        min-height:120px;
+        resize:none;
+    }
+
+    .contacto-form button{
+        background:white;
+        border:none;
+        padding:14px;
+        border-radius:8px;
+        cursor:pointer;
+        font-weight:bold;
+    }
+
+    .contacto-form button:hover{
+        background:#f0f0f0;
+    }
+
+    /* ================= RESPONSIVE ================= */
+
+    @media(max-width:900px){
+
+        .contacto-flex{
+            flex-direction:column;
+            align-items:center;
+        }
+
+        .contacto-info h1{
+            font-size:40px;
+            text-align:center;
+        }
+
+        .info-grid{
+            grid-template-columns:1fr;
+        }
+
+        .contacto-form{
+            width:100%;
+            max-width:100%;
+        }
+
+    }
+
+
+
+
+
+
+    
